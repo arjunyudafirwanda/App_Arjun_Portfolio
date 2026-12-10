@@ -7404,3 +7404,69 @@ html[data-theme="light"] {
 .art-eco-guardians .art-content p {
   color: rgba(236, 252, 203, 0.85);
 }
+
+.art-python-code-quest {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(96, 165, 250, 0.28),
+      transparent 33%
+    ),
+    radial-gradient(
+      circle at 15% 85%,
+      rgba(250, 204, 21, 0.2),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #101b36 0%, #172554 48%, #1e40af 100%);
+}
+
+.art-python-code-quest::before,
+.art-python-code-quest::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(147, 197, 253, 0.2);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.art-python-code-quest::before {
+  width: 220px;
+  height: 220px;
+  top: -95px;
+  right: -55px;
+  box-shadow:
+    0 0 0 25px rgba(147, 197, 253, 0.035),
+    0 0 0 50px rgba(147, 197, 253, 0.025);
+}
+
+.art-python-code-quest::after {
+  width: 150px;
+  height: 150px;
+  bottom: -85px;
+  left: -35px;
+  box-shadow: 0 0 0 25px rgba(250, 204, 21, 0.05);
+}
+
+.art-python-code-quest .art-content {
+  position: relative;
+  z-index: 1;
+}
+
+.art-python-code-quest .art-content > i {
+  color: #facc15;
+  filter: drop-shadow(0 0 14px rgba(250, 204, 21, 0.35));
+}
+
+.art-python-code-quest .art-content span {
+  color: #bfdbfe;
+}
+
+.art-python-code-quest .art-content h3 {
+  color: #ffffff;
+}
+
+.art-python-code-quest .art-content p {
+  color: rgba(219, 234, 254, 0.85);
+}
