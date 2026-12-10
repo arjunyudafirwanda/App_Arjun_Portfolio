@@ -7271,3 +7271,70 @@ html[data-theme="light"] {
 .art-geoquest .art-content p {
   color: rgba(255, 255, 255, 0.86);
 }
+
+.art-media-literacy {
+  position: relative;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(86, 214, 225, 0.23),
+      transparent 27%
+    ),
+    radial-gradient(
+      circle at 85% 75%,
+      rgba(145, 111, 255, 0.24),
+      transparent 29%
+    ),
+    linear-gradient(135deg, #111b36 0%, #233a68 52%, #176b76 100%);
+}
+
+.art-media-literacy::before {
+  content: "◎";
+  position: absolute;
+  top: -35px;
+  right: 24px;
+  display: grid;
+  place-items: center;
+  width: 125px;
+  height: 125px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 30px;
+  color: rgba(255, 255, 255, 0.14);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 105px;
+  font-weight: 800;
+  transform: rotate(10deg);
+  pointer-events: none;
+}
+
+.art-media-literacy::after {
+  content: "INVESTIGATE • VERIFY • SHARE WISELY";
+  position: absolute;
+  left: 20px;
+  bottom: 17px;
+  color: rgba(255, 255, 255, 0.23);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  pointer-events: none;
+}
+
+.art-media-literacy .art-content {
+  position: relative;
+  z-index: 1;
+}
+
+.art-media-literacy .art-content > i {
+  color: #78e2e8;
+}
+
+.art-media-literacy .art-content h3 {
+  color: #ffffff;
+}
+
+.art-media-literacy .art-content span,
+.art-media-literacy .art-content p {
+  color: rgba(255, 255, 255, 0.87);
+}
